@@ -1,5 +1,7 @@
 from flask import Flask, request, jsonify, render_template
 from flask_cors import CORS
+from dotenv import load_dotenv
+import os
 import requests
 
 app = Flask(__name__)
@@ -9,7 +11,11 @@ CORS(app)
 #  PASTE YOUR OPENROUTER API KEY HERE
 #  Get your free key from: https://openrouter.ai/keys
 # ─────────────────────────────────────────────────────────────
-OPENROUTER_API_KEY = "YOUR_OPENROUTER_API_KEY"
+
+
+load_dotenv()
+
+OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
 
 # You can use any OpenRouter model, for example:
 # "meta-llama/llama-3.3-8b-instruct:free"   <- free model

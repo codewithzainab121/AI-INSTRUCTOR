@@ -44,7 +44,6 @@ Key yahan se FREE mein lo: https://openrouter.ai/keys
 python app.py
 ```
 
-
 Browser mein kholo → **http://localhost:5000**
 
 ---
